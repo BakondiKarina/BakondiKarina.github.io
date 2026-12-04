@@ -1,9 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Győri Car - Autószervíz Eger</title>
+    <title>Győri Car Solution – Autószervíz Eger</title>
+    <meta name="description" content="Márkafüggetlen autószervíz Egerben: általános szervíz, dióhéjas szívószelep-tisztítás, motor- és váltófelújítás, céges flották. Csereautó igény szerint." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <link
       rel="stylesheet"
@@ -13,120 +17,157 @@
     />
   </head>
   <body>
-   <!-- Navbar Section -->
-   <nav class="navbar">
-    <div class="navbar__container">
-      <a href="index.html" id="navbar__logo">
-          <img src="img/GYORI CAR SOLUTION FEHÉR.png" alt="gyoricar" class="navbar__logo-img">Győri Car Solution
-      </a>
-      <div class="navbar__toggle" id="mobile-menu">
-        <span class="bar"></span> <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-      <ul class="navbar__menu">
-        <li class="navbar__item">
-          <a href="index.html" class="navbar__links" id="home-page">Főoldal</a>
-        </li>
-        <li class="navbar__item">
-          <a href="about.html" class="navbar__links" id="about-page">Rólunk</a>
-        </li>
-        <li class="navbar__item">
-          <a href="service.html" class="navbar__links" id="services-page"
-            >Szolgáltatások</a
-          >
-        </li>
-        <li class="navbar__btn">
-          <a href="https://www.facebook.com/profile.php?id=61561477081181" class="button" id="signup" target="_blank">Facebook</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
-
-    <!-- Hero Section -->
-    <div class="hero" id="home">
-      <div class="hero__container">
-        <h1 class="hero__heading">Az <span>Autószervíz,</span> ahol</h1>
-        <p class="hero__description">a gyorsaság és a szakértelem találkozik!</p>
-        <button class="main__btn" onclick="openBookingModal()">Időpontfoglalás</button>
-      </div>
-    </div>
-
-    <!-- Új modális ablak a "Időpontfoglalás" gombhoz -->
-    <div id="bookingModal" class="modal">
-      <div class="bookingModal-content">
-        <span class="bookingClose-btn" onclick="closeModal('bookingModal')">&times;</span>
-        <p id="modal-text">Időpontot Facebook üzenetben, e-mail címünkön vagy telefonon tudunk adni. Kérjük, amennyiben csereautóra van szüksége, jelezze időpontfoglalás alkalmával. A tisztítás akár egy egész napot is igénybe vehet, helyben várakozásra nincs lehetőség.</p>
-        <a href="https://www.facebook.com/profile.php?id=61561477081181" target="_blank">
-          <button class="facebook-btn">Tovább a Facebook-ra</button>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="index.html" id="navbar__logo">
+          <img src="img/GYORI CAR SOLUTION FEHÉR.png" alt="Győri Car Solution logó" class="navbar__logo-img" />Győri Car Solution
         </a>
+        <div class="navbar__toggle" id="mobile-menu" role="button" tabindex="0" aria-label="Menü megnyitása">
+          <span class="bar"></span> <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item"><a href="index.html" class="navbar__links" id="home-page">Főoldal</a></li>
+          <li class="navbar__item"><a href="about.html" class="navbar__links" id="about-page">Rólunk</a></li>
+          <li class="navbar__item"><a href="service.html" class="navbar__links" id="services-page">Szolgáltatások</a></li>
+          <li class="navbar__btn">
+            <a href="https://www.facebook.com/profile.php?id=61561477081181" class="button" id="signup" target="_blank" rel="noopener">Facebook</a>
+          </li>
+        </ul>
       </div>
-    </div>
+    </nav>
 
-    <!-- Section 1 -->
-    <div class="main" id="about">
-      <div class="main__container">
-        <div class="main__img--container">
-          <div class="main__img--card"><img src="img/main__img--card-1.jpg" alt="Autószervíz"></div>
+    <main>
+      <!-- Hero -->
+      <header class="hero" id="home">
+        <div class="hero__container">
+          <h1 class="hero__heading">Az <span>Autószervíz,</span> ahol</h1>
+          <p class="hero__description">a gyorsaság és a szakértelem találkozik!</p>
+          <button class="main__btn" onclick="openBookingModal()">Időpontfoglalás</button>
         </div>
-        <div class="main__content">
-          <h1>Igényes munkavégzés</h1>
-          <h2>Precíz munkát végzünk</h2>
-          <p>Szakértelmünkkel segítünk, hogy autód mindig útrakész legyen.</p>
+      </header>
+
+      <!-- Időpontfoglalás modál -->
+      <div id="bookingModal" class="modal">
+        <div class="bookingModal-content">
+          <span class="bookingClose-btn" onclick="closeModal('bookingModal')">&times;</span>
+          <p id="modal-text">Időpontot Facebook üzenetben, e-mail címünkön vagy telefonon tudunk adni. Kérjük, ha csereautóra van szüksége, jelezze időpontfoglaláskor. A tisztítás akár egy egész napot is igénybe vehet, helyben várakozásra nincs lehetőség.</p>
+          <a href="https://www.facebook.com/profile.php?id=61561477081181" target="_blank" rel="noopener">
+            <button class="facebook-btn">Tovább a Facebookra</button>
+          </a>
         </div>
       </div>
-    </div>
 
-   
-    <!-- Section 2 -->
-    <div class="main" id="sign-up">
-      <div class="main__container">
-        <div class="main__content">
-          <h1>Kényelem</h1>
-          <h2>Fontos, hogy ne legyen teher</h2>
-          <p>Csereautót biztosítunk számodra, hogy a menetrendet ne borítsa fel egy váratlan probléma.</p>
-        </div>
-        <div class="main__img--container">
-            <img src="img/main__img--card-2.jpg" alt="Kép a szolgáltatásról" class="main__img--card" id="card-2">
-            
+      <!-- Section 1 -->
+      <section class="main" id="about">
+        <div class="main__container">
+          <div class="main__img--container">
+            <div class="main__img--card"><img src="img/main__img--card-1.jpg" alt="Autószervíz" /></div>
+          </div>
+          <div class="main__content">
+            <h1>Igényes munkavégzés</h1>
+            <h2>Precíz munkát végzünk</h2>
+            <p>Szakértelmünkkel segítünk, hogy autód mindig útrakész legyen.</p>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <!-- Footer Section -->
-    <div class="footer__container">
+      <!-- Section 2 -->
+      <section class="main" id="sign-up">
+        <div class="main__container">
+          <div class="main__content">
+            <h1>Kényelem</h1>
+            <h2>Fontos, hogy ne legyen teher</h2>
+            <p>Csereautót biztosítunk számodra, hogy a menetrendet ne borítsa fel egy váratlan probléma.</p>
+          </div>
+          <div class="main__img--container">
+            <img src="img/main__img--card-2.jpg" alt="Kép a szolgáltatásról" class="main__img--card" id="card-2" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Miért minket -->
+      <section class="info">
+        <h2 class="info__title">Miért a Győri Car Solution?</h2>
+        <div class="info__grid">
+          <div class="info__item">
+            <h3>Márkafüggetlen szerviz</h3>
+            <p>Személygépjárművek és kisteherautók szervizelése, bármilyen márkáról legyen szó.</p>
+          </div>
+          <div class="info__item">
+            <h3>Csereautó</h3>
+            <p>Ha szükséged van rá, időpontfoglaláskor jelezd, és nem maradsz autó nélkül.</p>
+          </div>
+          <div class="info__item">
+            <h3>Céges flották</h3>
+            <p>Legfeljebb 10 járműves cégeknek, igény esetén kiszállással.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Folyamat -->
+      <section class="info">
+        <h2 class="info__title">Hogyan zajlik a szervizelés?</h2>
+        <ol class="steps">
+          <li><strong>Időpontot kérsz.</strong> Facebook üzenetben, e-mailben vagy telefonon.</li>
+          <li><strong>Jelzed, ha csereautó kell.</strong> Foglaláskor szólj, és előre megoldjuk.</li>
+          <li><strong>Elvégezzük a munkát.</strong> Egy-egy munka, például a dióhéjas tisztítás, akár egy napot is igénybe vehet.</li>
+          <li><strong>Visszaadjuk az autót.</strong> Útra készen.</li>
+        </ol>
+      </section>
+
+      <!-- GYIK -->
+      <section class="info">
+        <h2 class="info__title">Gyakori kérdések</h2>
+        <div class="faq">
+          <details>
+            <summary>Hogyan kérhetek időpontot?</summary>
+            <p>Facebook üzenetben, e-mailben (gyoricarsolution@gmail.com) vagy telefonon (70/514-8524).</p>
+          </details>
+          <details>
+            <summary>Megvárhatom helyben a javítást?</summary>
+            <p>Sajnos nem, helyben várakozásra nincs lehetőség. A tisztítás akár egy egész napot is igénybe vehet, ezért érdemes csereautót kérni.</p>
+          </details>
+          <details>
+            <summary>Vállaltok céges autók szervizelését?</summary>
+            <p>Igen, legfeljebb 10 gépjárműig cégenként, akár kiszállással is.</p>
+          </details>
+        </div>
+        <a class="main__btn info__cta" href="tel:+36705148524">Hívj minket: 70/514-8524</a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer__container">
       <div class="footer__links">
         <div class="footer__link--wrapper">
-            <div class="footer__link--wrapper">
-                <div id="footer__link--items" class="footer__link--items">
-                  <h2>Social Media</h2>
-                  <a href="https://www.facebook.com/profile.php?id=61561477081181">Facebook</a>
-                </div>
-            </div>
+          <div class="footer__link--items">
+            <h2>Közösségi média</h2>
+            <a href="https://www.facebook.com/profile.php?id=61561477081181" target="_blank" rel="noopener">Facebook</a>
+          </div>
           <div class="footer__link--items">
             <h2>Kapcsolat</h2>
-            <a href="/">Tel: 70/514-8524</a> <a href="/">E-mail: gyoricarsolution@gmail.com</a>
-            <a href="/">Hely: Eger</a>
+            <a href="tel:+36705148524">Tel: 70/514-8524</a>
+            <a href="mailto:gyoricarsolution@gmail.com">E-mail: gyoricarsolution@gmail.com</a>
+            <span>Hely: Eger</span>
           </div>
         </div>
-        
       </div>
       <section class="social__media">
         <div class="social__media--wrap">
           <div class="footer__logo">
             <a href="index.html" id="footer__logo">
-                <img src="img/GYORI CAR SOLUTION FEHÉR.png" alt="Győri Car Solution Logo" class="footer__logo-img">
+              <img src="img/GYORI CAR SOLUTION FEHÉR.png" alt="Győri Car Solution logó" class="footer__logo-img" />
             </a>
           </div>
-          <p class="website__rights">© Győri Car 2024. All rights reserved</p>
+          <p class="website__rights">© Győri Car 2024. Minden jog fenntartva.</p>
           <div class="social__icons">
-            <a href="https://www.facebook.com/profile.php?id=61561477081181" class="social__icon--link" target="_blank"
-              ><i class="fab fa-facebook"></i
-            ></a>
+            <a href="https://www.facebook.com/profile.php?id=61561477081181" class="social__icon--link" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
           </div>
         </div>
       </section>
-    </div>
+    </footer>
 
     <script src="script.js"></script>
   </body>
