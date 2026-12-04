@@ -49,7 +49,7 @@
     align-items: center;
     cursor: pointer;
     text-decoration: none;
-    font-size: 1,5rem;
+    font-size: 1.5rem;
   }
   
   .navbar__menu {
@@ -760,12 +760,12 @@
     color: #fff;
     text-decoration: none;
     margin-bottom: 0.5rem;
-    transition: 0.3 ease-out;
+    transition: 0.3s ease-out;
   }
   
   #footer__link--items a:hover {
     color: #ff8177;
-    transition: 0.3 ease-out;
+    transition: 0.3s ease-out;
   }
   
   .social__icon--link {
